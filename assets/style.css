@@ -31,17 +31,6 @@ body {
   overflow-x: hidden;
 }
 
-/* faint film grain, in keeping with the faded 80s anime look */
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 50;
-  opacity: .06;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-}
-
 img { max-width: 100%; height: auto; display: block; }
 
 a { color: var(--cyan); text-underline-offset: 3px; }
@@ -71,10 +60,10 @@ p { margin: 0 0 1em; }
 /* ---------- Landing ---------- */
 
 .hero { position: relative; background: #0d1222; }
-.hero img { width: 100%; }
+.hero img { width: 100%; max-height: 92vh; object-fit: cover; object-position: 50% 40%; }
 .hero::after {
   content: "";
-  position: absolute; left: 0; right: 0; bottom: 0; height: 22%;
+  position: absolute; left: 0; right: 0; bottom: 0; height: 13%;
   background: linear-gradient(to bottom, transparent, var(--night));
   pointer-events: none;
 }
@@ -114,7 +103,6 @@ section { padding: 56px 0; }
   text-transform: uppercase;
   color: var(--cream);
 }
-.section-title span { color: var(--cyan); }
 
 .features {
   display: grid; gap: 16px;
