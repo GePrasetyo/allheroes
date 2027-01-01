@@ -87,14 +87,16 @@ p { margin: 0 0 1em; }
   border: 1px solid var(--line); color: var(--muted);
 }
 
-.status {
-  display: inline-block; margin-top: 26px;
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 26px; }
+.status, .join {
   font-family: var(--display); font-weight: 800; font-style: italic;
   font-size: 22px; letter-spacing: .03em; text-transform: uppercase;
   padding: 10px 22px; border-radius: 8px;
-  background: var(--red); color: var(--cream);
   box-shadow: 4px 4px 0 #0b0f1c;
 }
+.status { background: var(--red); color: var(--cream); }
+.join { background: var(--cyan); color: var(--night); text-decoration: none; }
+.join:hover { background: var(--cream); color: var(--night); }
 
 section { padding: 56px 0; }
 
